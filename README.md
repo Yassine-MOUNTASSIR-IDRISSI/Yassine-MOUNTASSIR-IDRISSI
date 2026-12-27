@@ -39,6 +39,8 @@ I can reschedule a chapter draft from the calendar, import papers from Zotero an
 
 **Built with** · React · TypeScript · Node.js
 
+[Try the interactive demo](https://myphd-calendar-demo.y-mountassiridrissi.chatgpt.site/) · [View MyPhD screenshots on GitHub](https://github.com/Yassine-MOUNTASSIR-IDRISSI/MyPhD)
+
 ### [Smart Office](https://github.com/Yassine-MOUNTASSIR-IDRISSI/PFE_SmartOfficee_Licence#readme)
 
 I designed **11 screens** for a team project that helps people monitor gas, smoke and humidity in an office. The interface lets users check live readings and compare them with past measurements.
