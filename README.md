@@ -29,7 +29,15 @@ The test is whether the learner can use the past tense in a new sentence without
 - **Learning analytics** — What can a learner’s next attempt tell us about the usefulness of feedback?
 - **Inclusive EdTech** — How can learners choose the kind of support they need?
 
-## Featured project
+## Featured projects
+
+### MyPhD · PhD calendar and research workspace
+
+I built **MyPhD** to plan thesis work around deadlines. Its monthly calendar brings research tasks and milestones together and highlights what’s overdue, due today or coming up in the next seven days.
+
+I can reschedule a chapter draft from the calendar, import papers from Zotero and track word counts by chapter. The local version keeps research data on my own computer.
+
+**Built with** · React · TypeScript · Node.js
 
 ### [Smart Office](https://github.com/Yassine-MOUNTASSIR-IDRISSI/PFE_SmartOfficee_Licence#readme)
 
